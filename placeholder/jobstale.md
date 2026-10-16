@@ -5,9 +5,9 @@ Permission requise: `placeholdertale.use`
 ## Placeholders
 - `%jobstale_jobs%` - Nombre de metiers.
 - `%jobstale_job<job=miner>%` - Id du metier.
-- `%jobstale_level<job=miner>%` - Niveau du metier.
-- `%jobstale_exp<job=miner>%` - Exp du metier.
-- `%jobstale_exp_total<job=miner>%` - Exp totale du metier.
+- `%jobstale_level<job=miner>%` - Niveau d'affinite du metier.
+- `%jobstale_exp<job=miner>%` - XP d'affinite actuelle.
+- `%jobstale_exp_total<job=miner>%` - XP d'affinite totale.
 - `%jobstale_prestige<job=miner>%` - Prestige du metier.
 - `%jobstale_specialization<job=miner>%` - Specialisation du metier.
 - `%jobstale_specialization_display<job=miner>%` - Nom affiche de la specialisation.

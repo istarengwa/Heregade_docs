@@ -68,7 +68,7 @@ Boutons **verrouillés niveau 1** (feature non disponible, pas d'indication "niv
 ### Package & build
 - Migration `com.essentiale` → `com.heregade.essentiale`
 - `build.gradle.kts` : Kotlin 2.0.21 + `com.gradleup.shadow` 9.3.1, JVM 22, `processResources` expand manifest
-- `manifest.json` : `Group=Heregade`, `Main=com.heregade.essentiale.EssentialePlugin`, `IncludesAssetPack=true`, `ServerVersion="=0.7.2"`
+- `manifest.json` : `Group=Heregade`, `Main=com.heregade.essentiale.EssentialePlugin`, `IncludesAssetPack=true`, `ServerVersion="=0.7.4"`
 - Dépendance serveur : `docs/HytaleServer/HytaleServer.jar` synchronisé dans `essentiale/libs/`
 
 ### Structure cible

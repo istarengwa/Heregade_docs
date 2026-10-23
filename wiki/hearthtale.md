@@ -11,7 +11,7 @@
 - Améliorations payées en Po via Vaultial avec un prérequis d'Essor.
 - Score d'Essor pondéré selon le type, la qualité et le niveau des constructions.
 - PVP, monstres hostiles et téléportation publique configurables par permission.
-- Limites activables dans le monde, avec une préférence indépendante par joueur et par zone, et contours permanents sur la carte.
+- Limites activables dans le monde, avec une préférence indépendante par joueur et par zone, et contours permanents sur la carte sans marqueurs de contour dans la boussole.
 - Téléportation depuis les marqueurs avec contrôle serveur des droits.
 - Coffre de 27 emplacements dans les foyers et sites.
 - Quais de pêche, mines et fermes capturables, améliorables et productifs.

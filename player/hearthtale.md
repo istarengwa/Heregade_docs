@@ -27,7 +27,7 @@ Les permissions serveur peuvent verrouiller certains réglages même pour un pro
 - Monstres hostiles : activés.
 - PVP : désactivé.
 - Téléportation vers le foyer : publique.
-- Limites du territoire : masquées par défaut et activables depuis le menu, uniquement pour vous et uniquement sur la zone choisie.
+- Limites du territoire : masquées par défaut et activables depuis le menu, uniquement pour vous et uniquement sur la zone choisie. Le contour reste visible sur la carte, mais ses points ne sont pas affichés dans la boussole.
 
 ## Progression du foyer
 

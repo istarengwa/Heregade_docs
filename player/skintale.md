@@ -13,6 +13,9 @@ durabilité, tes enchantements, tes runes et ta maîtrise restent inchangés.
 
 Le parchemin disparaît après la réussite. Le skin reste attaché à l'objet : tu
 peux ensuite vendre, donner ou échanger l'équipement avec son apparence.
+Aucune permission Skintale n'est nécessaire pour utiliser un parchemin valide.
+Un équipement possédant déjà une apparence peut recevoir un nouveau skin de
+la même famille ; ses statistiques et son objet d'origine restent inchangés.
 
 ## Utiliser un skin permanent
 

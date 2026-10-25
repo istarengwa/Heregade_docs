@@ -2,7 +2,7 @@
 
 ## Installation et données
 
-- JAR : `mods/skintale-0.1.3.jar`
+- JAR : `mods/skintale-0.1.6.jar`
 - Configuration : `mods/Heregade_Skintale/skins.json`
 - Secret des parchemins : `mods/Heregade_Skintale/scroll-secret.key`
 - Parchemins consommés : `mods/Heregade_Skintale/redeemed-scrolls.json`
@@ -26,6 +26,8 @@ parchemins distribués auparavant.
 
 ## Commandes
 
+- `/skintale catalog` : ouvre le catalogue complet et donne le parchemin de
+  l'apparence sélectionnée à l'administrateur ;
 - `/skintale give-scroll <skin> [joueur]` : crée et donne un parchemin signé ;
 - `/skintale reload` : recharge `skins.json` ; redémarrer le monde pour préparer
   les variants d'un skin nouveau ou modifié ;
@@ -43,6 +45,10 @@ parchemins distribués auparavant.
 `adminPermission` et `usePermission` peuvent être changées dans `skins.json`.
 Le champ `permission` de chaque skin peut également utiliser un droit provenant
 du système de rangs ou de la boutique.
+
+Toutes les armes, tous les outils et toutes les armures chargés sont catalogués
+automatiquement. Leur permission par défaut suit la forme
+`skintale.skin.asset_<identifiant_normalise>`.
 
 ## Configuration
 

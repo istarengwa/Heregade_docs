@@ -2,7 +2,7 @@
 
 ## Installation et données
 
-- JAR : `mods/skintale-0.1.6.jar`
+- JAR : `mods/skintale-0.1.10.jar`
 - Configuration : `mods/Heregade_Skintale/skins.json`
 - Secret des parchemins : `mods/Heregade_Skintale/scroll-secret.key`
 - Parchemins consommés : `mods/Heregade_Skintale/redeemed-scrolls.json`
@@ -27,7 +27,8 @@ parchemins distribués auparavant.
 ## Commandes
 
 - `/skintale catalog` : ouvre le catalogue complet et donne le parchemin de
-  l'apparence sélectionnée à l'administrateur ;
+  l'apparence sélectionnée à l'administrateur ; des onglets filtrent les
+  armures, armes, pioches, autres outils et autres apparences ;
 - `/skintale give-scroll <skin> [joueur]` : crée et donne un parchemin signé ;
 - `/skintale reload` : recharge `skins.json` ; redémarrer le monde pour préparer
   les variants d'un skin nouveau ou modifié ;

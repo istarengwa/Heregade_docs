@@ -1,6 +1,6 @@
 # Skintale - Placeholders
 
-Skintale n'expose aucun placeholder Placeholdertale dans sa version 0.1.10.
+Skintale n'expose aucun placeholder Placeholdertale dans sa version 0.1.11.
 
 Les intégrations boutique doivent utiliser les permissions
 `skintale.skin.<id>`. Les informations cosmétiques restent enregistrées sur

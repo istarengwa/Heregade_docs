@@ -2,7 +2,7 @@
 
 ## Installation et données
 
-- JAR : `mods/skintale-0.1.10.jar`
+- JAR : `mods/skintale-0.1.11.jar`
 - Configuration : `mods/Heregade_Skintale/skins.json`
 - Secret des parchemins : `mods/Heregade_Skintale/scroll-secret.key`
 - Parchemins consommés : `mods/Heregade_Skintale/redeemed-scrolls.json`

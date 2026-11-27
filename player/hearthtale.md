@@ -47,7 +47,7 @@ Les quais de pêche, mines et fermes sont placés par le staff puis capturés de
 
 - Une zone neutre est capturée immédiatement.
 - Une zone capturée est protégée pendant 24 heures par défaut.
-- Une fois vulnérable, sa conquête dure 5 minutes.
+- Une fois vulnérable, sa conquête exige une préparation matérielle et des objectifs tenus sur place, pendant le créneau autorisé.
 - La production et la téléportation sont suspendues pendant une contestation.
 - Une Braise ancestrale peut prolonger la protection d'un site ou de tout le domaine.
 
@@ -68,3 +68,14 @@ Le réglage de téléportation publique concerne uniquement les joueurs extérie
 ## Commandes
 
 Il n'existe aucune commande de gestion destinée aux joueurs. `hearthtale-map` est une action technique utilisée par la carte : elle ne doit pas être saisie manuellement.
+
+
+## Habitants, demandes et talents — 1.4.26
+
+Les sites capturés accueillent des habitants à partir de l’Essor II. Utilisez F sur un habitant ou le bouton Vie du totem pour ouvrir les demandes quotidiennes, vos talents, les projets et les choix de production. Seuls les membres du foyer contrôleur peuvent échanger.
+
+Les demandes personnelles se renouvellent chaque jour à minuit, heure de Paris par défaut. Les approvisionnements collectifs inachevés restent ouverts. Une livraison collective achevée peut ajouter 5 h de protection, avec deux gains au maximum par site sur 24 h glissantes. L’XP des contributions est attribuée à l’achèvement ; les apports annulés sont récupérables dans Restitutions.
+
+L’XP et les talents restent personnels, séparément pour la mine, la ferme et la pêche. Les projets et productions débloqués restent installés dans le site. Les conquêtes demandent des ressources puis une présence effective sur les objectifs ; les défenseurs doivent tenir le terrain pour repousser l’attaque.
+
+Règles détaillées : [Sites vivants](../../hearthtale/docs/SITES_VIVANTS.md).

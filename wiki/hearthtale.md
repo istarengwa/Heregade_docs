@@ -42,7 +42,7 @@ Les paliers par défaut sont Essor I à V à 0, 75, 250, 700 et 1 800 points. Da
 | Mine | 1 minerai de fer toutes les 15 minutes |
 | Ferme | 3 blés toutes les 15 minutes |
 
-Chaque site conserve un rayon de 16 blocs. Il peut atteindre cinq niveaux sans dépasser le niveau de son foyer contrôleur. Après une capture, il reste protégé pendant 24 heures ; une conquête ultérieure dure 5 minutes. La Braise ancestrale ajoute 12 heures à un site ou 3 heures à chaque site du domaine, dans la limite de 48 heures restantes.
+Chaque site conserve un rayon de 16 blocs. Il peut atteindre cinq niveaux sans dépasser le niveau de son foyer contrôleur. Après une capture, il reste protégé pendant 24 heures ; une conquête ultérieure exige des matériaux et une présence sur plusieurs objectifs, dans le créneau autorisé. La Braise ancestrale ajoute 12 heures à un site ou 3 heures à chaque site du domaine, dans la limite de 48 heures restantes.
 
 ## Téléportation depuis la carte
 
@@ -74,3 +74,14 @@ Les réglages initiaux sont : PVP désactivé, monstres activés et téléportat
 - Économie : Vaultial pour les améliorations en Po.
 - Carte : marqueur central, contours des territoires et téléportation sécurisée.
 - Tables principales : `hearthtale_territories`, `hearthtale_members`, `hearthtale_membership_cooldowns` et `hearthtale_development_blocks`.
+
+
+## Habitants, demandes et talents — 1.4.26
+
+Les sites capturés accueillent des habitants à partir de l’Essor II. Utilisez F sur un habitant ou le bouton Vie du totem pour ouvrir les demandes quotidiennes, vos talents, les projets et les choix de production. Seuls les membres du foyer contrôleur peuvent échanger.
+
+Les demandes personnelles se renouvellent chaque jour à minuit, heure de Paris par défaut. Les approvisionnements collectifs inachevés restent ouverts. Une livraison collective achevée peut ajouter 5 h de protection, avec deux gains au maximum par site sur 24 h glissantes. L’XP des contributions est attribuée à l’achèvement ; les apports annulés sont récupérables dans Restitutions.
+
+L’XP et les talents restent personnels, séparément pour la mine, la ferme et la pêche. Les projets et productions débloqués restent installés dans le site. Les conquêtes demandent des ressources puis une présence effective sur les objectifs ; les défenseurs doivent tenir le terrain pour repousser l’attaque.
+
+Règles détaillées : [Sites vivants](../../hearthtale/docs/SITES_VIVANTS.md).

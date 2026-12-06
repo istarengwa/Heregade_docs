@@ -6,3 +6,7 @@ hud/*
 hytaleserver/*
 design/*
 artwork/*
+
+# Local server SDK and Java build artifacts must never enter documentation history.
+[Hh]ytale[Ss]erver/
+*.[jJ][aA][rR]
